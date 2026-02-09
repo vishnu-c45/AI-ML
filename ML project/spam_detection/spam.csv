@@ -1,0 +1,9 @@
+text,label
+"Win a free iPhone now",spam
+"Congratulations! You have won a lottery",spam
+"Claim your free prize today",spam
+"Meeting at 10 AM tomorrow",ham
+"Project update attached",ham
+"Let us have a call regarding work",ham
+"Exclusive offer just for you",spam
+"Your account has been updated",ham
